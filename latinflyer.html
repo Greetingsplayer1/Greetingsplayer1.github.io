@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Kyle Medina | Developer Portfolio</title>
+<link rel="icon" href="favicon.ico">
+
+<style>
+body {
+    color: #000000; 
+    background-color: #FFFDD0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+  }
+
+.navbar {
+    display: flex;
+    background-color: #FFFDD0;
+    border-bottom: 4px solid #D4AF37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+.navbar a, .dropbtn {
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+.navbar a:hover, .dropdown:hover .dropbtn {
+    background-color: #002147;
+  }
+   
+  .web-container {
+    position: relative; /* Sets the anchor point for everything inside */
+      width: 100%;
+      height: 600px; /* Gives the web room to breathe */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+  }
+
+  .center-node {
+    width: 150px;
+    height: 150px;
+    background-color: #D4AF37;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 35%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .spoke {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 250px;
+  height: 2px;
+  background: #57606f;
+  transform-origin: left center;
+  
+  /* Automatically distributes spokes evenly */
+  --angle: calc((360deg / var(--total)) * var(--i));
+  transform: translateY(-50%) rotate(var(--angle));
+  z-index: 1;
+  }
+  
+  .node {
+    width: 80px;
+    height: 80px;
+    background: #2f3542;
+    color: #f1f2f6;
+    border: 2px solid #57606f;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 14px;
+    position: relative;
+  }
+  
+  .branch {
+    position: absolute;
+    /* Rotate to angle, push out 150px, then counter-rotate so text is flat */
+    transform: rotate(var(--angle)) translate(250px) rotate(calc(-1 * var(--angle)));
+    z-index: 2;
+}
+
+  .node {
+  }
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="index.html" style="color: #000000;;">Home</a>
+  <a href="grades.html" style="color: #000000;;">Grades</a>
+  <a href="project.html" style="color: #000000;;">Projects</a>
+  </div>
+</div>
+
+<h1>Latin Flyer</h1>
+<p>This is a simple Latin flyer proposing a page to view latin with information on each good part .</p>
+<div class="web-container">
+  <div class="center-node">Core Idea</div>
+
+  <!-- Branch 1 (0 degrees / Right) -->
+  <div class="spoke" style="--angle: 0deg;"></div>
+  <div class="branch" style="--angle: 0deg;"><div class="node">Yada yada this is some bull I want this to have squares instead beaucse not eveyrthing fits</div></div>
+
+  <!-- Branch 2 (72 degrees) -->
+  <div class="spoke" style="--angle: 72deg;"></div>
+  <div class="branch" style="--angle: 72deg;"><div class="node">Idea 2</div></div>
+
+  <!-- Branch 3 (144 degrees) -->
+  <div class="spoke" style="--angle: 144deg;"></div>
+  <div class="branch" style="--angle: 144deg;"><div class="node">Idea 3</div></div>
+
+  <!-- Branch 4 (216 degrees) -->
+  <div class="spoke" style="--angle: 216deg;"></div>
+  <div class="branch" style="--angle: 216deg;"><div class="node">Idea 4</div></div>
+
+  <!-- Branch 5 (288 degrees) -->
+  <div class="spoke" style="--angle: 288deg;"></div>
+  <div class="branch" style="--angle: 288deg;"><div class="node">Idea 5</div></div>
+
+  <div class="spoke" style="--angle: 320deg;"></div>
+  <div class="branch" style="--angle: 320deg;"><div class="node">Idea 6</div></div>
+</div>
+
+
+
+</body>
+</html>
